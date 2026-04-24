@@ -131,8 +131,8 @@
         <div class="scrollbar-inner">
             <!-- Brand -->
             <div class="sidenav-header d-flex align-items-center">
-                <a class="navbar-brand" href="javascript:void(0)">
-                    <h2 class="text-primary font-weight-bold" style="letter-spacing: 2px;">QUANTUM</h2>
+                <a class="navbar-brand" href="{{ route('admin.profile.show' , ['user' => Auth::user() -> id ])}}">
+                    <img src="{{ URL::to('../assets/img/brand/logo.png') }}" class="navbar-brand-img" alt="Quantum EMS Logo" style="max-height: 40px;">
                 </a>
                 <div class=" ml-auto ">
                     <!-- Sidenav toggler -->
